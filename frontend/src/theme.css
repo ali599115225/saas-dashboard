@@ -1,0 +1,36 @@
+/* الوضع الليلي */
+.dark-mode {
+  background-color: #121212;
+  color: #fff;
+}
+
+/* Sidebar */
+.dark-mode .sidebar {
+  background: #1a1a1a !important;
+  color: #fff !important;
+}
+
+/* Navbar */
+.dark-mode .navbar {
+  background: #222 !important;
+  color: #fff !important;
+}
+
+/* الجداول */
+.dark-mode table {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.dark-mode th {
+  background: #333;
+}
+
+.dark-mode td {
+  border-bottom: 1px solid #444;
+}
+
+/* الأزرار */
+.dark-mode button {
+  opacity: 0.9;
+}

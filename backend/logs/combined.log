@@ -1,0 +1,4 @@
+{"level":"error","message":"ENOENT: no such file or directory, stat '/mnt/c/Users/ali59/Desktop/frontend/dist/index.html'","method":"GET","stack":"Error: ENOENT: no such file or directory, stat '/mnt/c/Users/ali59/Desktop/frontend/dist/index.html'","timestamp":"2026-04-24T06:42:56.744Z","url":"/auth/login"}
+{"level":"info","message":"GET /auth/login 500 35 - 6.744 ms","timestamp":"2026-04-24T06:42:56.749Z"}
+{"level":"error","message":"ENOENT: no such file or directory, stat '/mnt/c/Users/ali59/Desktop/frontend/dist/index.html'","method":"GET","stack":"Error: ENOENT: no such file or directory, stat '/mnt/c/Users/ali59/Desktop/frontend/dist/index.html'","timestamp":"2026-04-24T06:43:14.418Z","url":"/auth/login"}
+{"level":"info","message":"GET /auth/login 500 35 - 9.332 ms","timestamp":"2026-04-24T06:43:14.422Z"}
